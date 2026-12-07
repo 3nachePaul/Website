@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:33:04.322909Z",
-  "generated_at_local": "2026-12-06T17:33+02:00",
+  "generated_at": "2026-12-07T19:03:46.803036Z",
+  "generated_at_local": "2026-12-07T21:03+02:00",
   "timezone": "Europe/Bucharest",
   "schedule": "Daily at 08:07 Europe/Bucharest",
   "stats": {
     "total": 54,
     "critical": 12,
     "high": 2,
-    "watch": 24,
-    "context": 16,
+    "watch": 23,
+    "context": 17,
     "categories": {
       "vulnerability": 40,
-      "threat-intel": 6,
-      "malware": 3,
-      "endpoint": 2,
-      "data-breach": 2,
+      "threat-intel": 5,
+      "data-breach": 5,
+      "malware": 2,
+      "endpoint": 1,
       "identity": 1
     },
     "sources_ok": 11,
@@ -91,15 +91,15 @@
   ],
   "articles": [
     {
-      "id": "0c75bfff59fd",
-      "title": "CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326",
-      "summary": "Ping Identity PingIDM. CISA required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+      "id": "3040a7b5c875",
+      "title": "CVE-2026-145693: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693",
+      "summary": "Microsoft Exchange Server. CISA required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
       "source": "CISA Known Exploited Vulnerabilities",
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
-      "published_at": "2026-12-04T00:00:00Z",
-      "age_hours": 64,
+      "published_at": "2026-12-07T00:00:00Z",
+      "age_hours": 19,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 100,
@@ -113,7 +113,7 @@
         "observed-in-wild"
       ],
       "cves": [
-        "CVE-2026-80326"
+        "CVE-2026-145693"
       ],
       "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
       "first_checks": [
@@ -123,8 +123,8 @@
       ],
       "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
       "is_kev": true,
-      "product": "Ping Identity PingIDM",
-      "due_date": "2026-12-07",
+      "product": "Microsoft Exchange Server",
+      "due_date": "2026-12-10",
       "known_ransomware_use": "Unknown"
     },
     {
@@ -136,7 +136,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-04T00:00:00Z",
-      "age_hours": 64,
+      "age_hours": 91,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 100,
@@ -173,7 +173,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-04T00:00:00Z",
-      "age_hours": 64,
+      "age_hours": 91,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 100,
@@ -204,6 +204,43 @@
       "known_ransomware_use": "Unknown"
     },
     {
+      "id": "0c75bfff59fd",
+      "title": "CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326",
+      "summary": "Ping Identity PingIDM. CISA required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+      "source": "CISA Known Exploited Vulnerabilities",
+      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "source_kind": "kev",
+      "published_at": "2026-12-04T00:00:00Z",
+      "age_hours": 91,
+      "category": "vulnerability",
+      "priority": "critical",
+      "priority_score": 96,
+      "tags": [
+        "vulnerability",
+        "active-exploitation",
+        "patch"
+      ],
+      "evidence": [
+        "kev",
+        "observed-in-wild"
+      ],
+      "cves": [
+        "CVE-2026-80326"
+      ],
+      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
+      "first_checks": [
+        "Confirm whether the affected product and version exist in your environment.",
+        "Check patch or mitigation status with the asset owner.",
+        "Hunt for exploitation indicators named by the primary source."
+      ],
+      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
+      "is_kev": true,
+      "product": "Ping Identity PingIDM",
+      "due_date": "2026-12-07",
+      "known_ransomware_use": "Unknown"
+    },
+    {
       "id": "87087d882c5e",
       "title": "CVE-2026-87887: Acronis Acronis Backup Incorrect Authorization Vulnerability",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887",
@@ -212,7 +249,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-03T00:00:00Z",
-      "age_hours": 88,
+      "age_hours": 115,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -249,7 +286,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-11-30T00:00:00Z",
-      "age_hours": 160,
+      "age_hours": 187,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -286,7 +323,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-11-30T00:00:00Z",
-      "age_hours": 160,
+      "age_hours": 187,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -323,7 +360,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-11-27T00:00:00Z",
-      "age_hours": 232,
+      "age_hours": 259,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -360,7 +397,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-11-27T00:00:00Z",
-      "age_hours": 232,
+      "age_hours": 259,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -397,7 +434,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-11-27T00:00:00Z",
-      "age_hours": 232,
+      "age_hours": 259,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -434,7 +471,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-11-25T00:00:00Z",
-      "age_hours": 280,
+      "age_hours": 307,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -471,7 +508,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-11-25T00:00:00Z",
-      "age_hours": 280,
+      "age_hours": 307,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -501,43 +538,6 @@
       "known_ransomware_use": "Unknown"
     },
     {
-      "id": "18c9e31e1d5c",
-      "title": "CVE-2025-41450: Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-41450",
-      "summary": "Danfoss AK-SM 800A Series. CISA required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-      "source": "CISA Known Exploited Vulnerabilities",
-      "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "source_kind": "kev",
-      "published_at": "2026-11-25T00:00:00Z",
-      "age_hours": 280,
-      "category": "vulnerability",
-      "priority": "critical",
-      "priority_score": 96,
-      "tags": [
-        "vulnerability",
-        "active-exploitation",
-        "patch"
-      ],
-      "evidence": [
-        "kev",
-        "observed-in-wild"
-      ],
-      "cves": [
-        "CVE-2025-41450"
-      ],
-      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
-      "first_checks": [
-        "Confirm whether the affected product and version exist in your environment.",
-        "Check patch or mitigation status with the asset owner.",
-        "Hunt for exploitation indicators named by the primary source."
-      ],
-      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
-      "is_kev": true,
-      "product": "Danfoss AK-SM 800A Series",
-      "due_date": "2026-12-09",
-      "known_ransomware_use": "Unknown"
-    },
-    {
       "id": "b9e90edbbeed",
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -546,10 +546,10 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-04T12:00:00Z",
-      "age_hours": 52,
+      "age_hours": 79,
       "category": "vulnerability",
       "priority": "high",
-      "priority_score": 74,
+      "priority_score": 70,
       "tags": [
         "vulnerability",
         "reported-exploitation",
@@ -572,25 +572,28 @@
       "is_kev": false
     },
     {
-      "id": "1157dacd31f1",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security.…",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/feed/",
-      "source_kind": "news",
-      "published_at": "2026-12-04T10:50:25Z",
-      "age_hours": 53,
+      "id": "9ceaf7931d7e",
+      "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-023/",
+      "summary": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context. No permanent security update is currently available; Microsoft states that it will release one for Exchange Server Subscription Edition (SE). CERT-EU strongly recommends…",
+      "source": "CERT-EU",
+      "source_url": "https://cert.europa.eu/publications/security-advisories-rss",
+      "source_kind": "advisory",
+      "published_at": "2026-12-07T15:16:17Z",
+      "age_hours": 4,
       "category": "vulnerability",
       "priority": "high",
-      "priority_score": 60,
+      "priority_score": 59,
       "tags": [
         "vulnerability",
-        "reported-exploitation",
-        "patch"
+        "patch",
+        "m365-entra",
+        "browser"
       ],
       "evidence": [],
-      "cves": [],
+      "cves": [
+        "CVE-2026-145693"
+      ],
       "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
       "first_checks": [
         "Confirm whether the affected product and version exist in your environment.",
@@ -609,7 +612,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-03T12:00:00Z",
-      "age_hours": 76,
+      "age_hours": 103,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 52,
@@ -640,7 +643,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-30T12:00:00Z",
-      "age_hours": 148,
+      "age_hours": 175,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 52,
@@ -671,7 +674,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-25T12:00:00Z",
-      "age_hours": 268,
+      "age_hours": 295,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 52,
@@ -697,6 +700,35 @@
       "is_kev": false
     },
     {
+      "id": "948a6179fce4",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users.…",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/feed/",
+      "source_kind": "news",
+      "published_at": "2026-12-07T08:30:41Z",
+      "age_hours": 11,
+      "category": "vulnerability",
+      "priority": "watch",
+      "priority_score": 46,
+      "tags": [
+        "vulnerability",
+        "patch",
+        "m365-entra"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
+      "first_checks": [
+        "Confirm whether the affected product and version exist in your environment.",
+        "Check patch or mitigation status with the asset owner.",
+        "Hunt for exploitation indicators named by the primary source."
+      ],
+      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
+      "is_kev": false
+    },
+    {
       "id": "eaf1c02649a9",
       "title": "Defense Critical Infrastructure Community Coordination Guide",
       "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
@@ -705,7 +737,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-02T12:00:00Z",
-      "age_hours": 100,
+      "age_hours": 127,
       "category": "threat-intel",
       "priority": "watch",
       "priority_score": 46,
@@ -732,7 +764,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-24T12:00:00Z",
-      "age_hours": 292,
+      "age_hours": 319,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 46,
@@ -761,7 +793,7 @@
       "source_url": "https://cert.europa.eu/publications/security-advisories-rss",
       "source_kind": "advisory",
       "published_at": "2026-11-18T18:30:42Z",
-      "age_hours": 429,
+      "age_hours": 457,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 45,
@@ -791,7 +823,7 @@
       "source_url": "https://cert.europa.eu/publications/security-advisories-rss",
       "source_kind": "advisory",
       "published_at": "2026-11-18T10:11:05Z",
-      "age_hours": 437,
+      "age_hours": 465,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 45,
@@ -820,7 +852,7 @@
       "source_url": "https://isc.sans.edu/rssfeed_full.xml",
       "source_kind": "operations",
       "published_at": "2026-12-02T19:03:55Z",
-      "age_hours": 92,
+      "age_hours": 120,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 44,
@@ -848,7 +880,7 @@
       "source_url": "https://advisory.splunk.com/feed.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-02T00:00:00Z",
-      "age_hours": 112,
+      "age_hours": 139,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -878,7 +910,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-01T12:00:00Z",
-      "age_hours": 124,
+      "age_hours": 151,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -909,7 +941,7 @@
       "source_url": "https://advisory.splunk.com/feed.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-20T00:00:00Z",
-      "age_hours": 400,
+      "age_hours": 427,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -937,7 +969,7 @@
       "source_url": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
       "source_kind": "research",
       "published_at": "2026-11-19T14:00:00Z",
-      "age_hours": 410,
+      "age_hours": 437,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -967,7 +999,7 @@
       "source_url": "https://advisory.splunk.com/feed.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-19T00:00:00Z",
-      "age_hours": 424,
+      "age_hours": 451,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -995,7 +1027,7 @@
       "source_url": "https://advisory.splunk.com/feed.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-18T00:00:00Z",
-      "age_hours": 448,
+      "age_hours": 475,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -1023,7 +1055,7 @@
       "source_url": "https://advisory.splunk.com/feed.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-18T00:00:00Z",
-      "age_hours": 448,
+      "age_hours": 475,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -1051,7 +1083,7 @@
       "source_url": "https://advisory.splunk.com/feed.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-18T00:00:00Z",
-      "age_hours": 448,
+      "age_hours": 475,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -1080,7 +1112,7 @@
       "source_url": "https://advisory.splunk.com/feed.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-18T00:00:00Z",
-      "age_hours": 448,
+      "age_hours": 475,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -1108,7 +1140,7 @@
       "source_url": "https://advisory.splunk.com/feed.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-18T00:00:00Z",
-      "age_hours": 448,
+      "age_hours": 475,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -1137,7 +1169,7 @@
       "source_url": "https://advisory.splunk.com/feed.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-18T00:00:00Z",
-      "age_hours": 448,
+      "age_hours": 475,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -1165,7 +1197,7 @@
       "source_url": "https://advisory.splunk.com/feed.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-18T00:00:00Z",
-      "age_hours": 448,
+      "age_hours": 475,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -1194,7 +1226,7 @@
       "source_url": "https://advisory.splunk.com/feed.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-18T00:00:00Z",
-      "age_hours": 448,
+      "age_hours": 475,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -1223,7 +1255,7 @@
       "source_url": "https://advisory.splunk.com/feed.xml",
       "source_kind": "advisory",
       "published_at": "2026-11-18T00:00:00Z",
-      "age_hours": 448,
+      "age_hours": 475,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -1243,18 +1275,18 @@
       "is_kev": false
     },
     {
-      "id": "afb55fb3a36e",
-      "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
-      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
-      "summary": "Written by: Aurora Blum, Kelli Vanderlee, Jess Xia, David Mainor Executive Summary As threat actors increasingly move beyond basic prompting to deploying autonomous multi-agent frameworks , automated vulnerability exploitation pipelines, and alternative monetization schemes like LLMJacking , the adversarial AI landscape has reached a critical inflection point. In this update, Google Threat Intelligence Group (GTIG)…",
-      "source": "Google Threat Intelligence",
-      "source_url": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
-      "source_kind": "research",
-      "published_at": "2026-11-16T14:00:00Z",
-      "age_hours": 482,
+      "id": "7902961a7a9a",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.…",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/feed/",
+      "source_kind": "news",
+      "published_at": "2026-12-07T12:21:42Z",
+      "age_hours": 7,
       "category": "vulnerability",
-      "priority": "watch",
-      "priority_score": 40,
+      "priority": "context",
+      "priority_score": 34,
       "tags": [
         "vulnerability",
         "patch"
@@ -1271,6 +1303,33 @@
       "is_kev": false
     },
     {
+      "id": "dbaedacd105c",
+      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+      "url": "https://isc.sans.edu/diary/rss/33578",
+      "summary": "A new major Wireshark version was released: version 5 .",
+      "source": "SANS Internet Storm Center",
+      "source_url": "https://isc.sans.edu/rssfeed_full.xml",
+      "source_kind": "operations",
+      "published_at": "2026-12-06T21:21:01Z",
+      "age_hours": 22,
+      "category": "threat-intel",
+      "priority": "context",
+      "priority_score": 34,
+      "tags": [
+        "threat-intel"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "The report can provide context for alerts already in the queue and ideas for targeted hunting.",
+      "first_checks": [
+        "Extract only indicators and behaviors supported by the source.",
+        "Compare them with recent SIEM, EDR, identity and network alerts.",
+        "Record relevant findings without blocking on unverified indicators alone."
+      ],
+      "escalate_when": "Escalate when supported indicators match internal telemetry or the reported behavior appears in your environment.",
+      "is_kev": false
+    },
+    {
       "id": "d896f99dd4cb",
       "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
       "url": "https://isc.sans.edu/diary/rss/33576",
@@ -1279,10 +1338,10 @@
       "source_url": "https://isc.sans.edu/rssfeed_full.xml",
       "source_kind": "operations",
       "published_at": "2026-12-04T17:26:31Z",
-      "age_hours": 46,
+      "age_hours": 74,
       "category": "vulnerability",
-      "priority": "watch",
-      "priority_score": 38,
+      "priority": "context",
+      "priority_score": 34,
       "tags": [
         "vulnerability",
         "patch"
@@ -1290,35 +1349,6 @@
       "evidence": [],
       "cves": [
         "CVE-2026-114938"
-      ],
-      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
-      "first_checks": [
-        "Confirm whether the affected product and version exist in your environment.",
-        "Check patch or mitigation status with the asset owner.",
-        "Hunt for exploitation indicators named by the primary source."
-      ],
-      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
-      "is_kev": false
-    },
-    {
-      "id": "759baee8b3a1",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents.…",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/feed/",
-      "source_kind": "news",
-      "published_at": "2026-12-04T19:18:19Z",
-      "age_hours": 44,
-      "category": "vulnerability",
-      "priority": "context",
-      "priority_score": 34,
-      "tags": [
-        "vulnerability"
-      ],
-      "evidence": [],
-      "cves": [
-        "CVE-2026-136858"
       ],
       "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
       "first_checks": [
@@ -1338,7 +1368,7 @@
       "source_url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
       "source_kind": "research",
       "published_at": "2026-12-03T02:34:26Z",
-      "age_hours": 85,
+      "age_hours": 112,
       "category": "malware",
       "priority": "context",
       "priority_score": 34,
@@ -1366,7 +1396,7 @@
       "source_url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
       "source_kind": "research",
       "published_at": "2026-12-01T22:34:57Z",
-      "age_hours": 113,
+      "age_hours": 140,
       "category": "endpoint",
       "priority": "context",
       "priority_score": 34,
@@ -1394,7 +1424,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-01T12:00:00Z",
-      "age_hours": 124,
+      "age_hours": 151,
       "category": "vulnerability",
       "priority": "context",
       "priority_score": 34,
@@ -1416,45 +1446,49 @@
       "is_kev": false
     },
     {
-      "id": "7a0e181a647a",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure.…",
+      "id": "ec032da732ad",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials.…",
       "source": "BleepingComputer",
       "source_url": "https://www.bleepingcomputer.com/feed/",
       "source_kind": "news",
-      "published_at": "2026-12-04T13:05:24Z",
-      "age_hours": 50,
-      "category": "identity",
+      "published_at": "2026-12-07T09:34:17Z",
+      "age_hours": 9,
+      "category": "vulnerability",
       "priority": "context",
-      "priority_score": 31,
+      "priority_score": 32,
       "tags": [
-        "identity"
+        "vulnerability",
+        "azure",
+        "cloud"
       ],
       "evidence": [],
-      "cves": [],
-      "why_l1_cares": "Identity activity often becomes the first visible signal before mailbox, cloud or endpoint impact.",
-      "first_checks": [
-        "Review risky sign-ins, impossible travel and unfamiliar devices.",
-        "Check MFA, password and app-consent changes around the event.",
-        "Correlate the account with mailbox, endpoint and token activity."
+      "cves": [
+        "CVE-2026-139934"
       ],
-      "escalate_when": "Escalate on successful anomalous sign-in, MFA reset, suspicious consent or token reuse.",
+      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
+      "first_checks": [
+        "Confirm whether the affected product and version exist in your environment.",
+        "Check patch or mitigation status with the asset owner.",
+        "Hunt for exploitation indicators named by the primary source."
+      ],
+      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
       "is_kev": false
     },
     {
-      "id": "94c5c12540de",
-      "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-      "url": "https://isc.sans.edu/diary/rss/33568",
-      "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and exploring many services that the ISC provides.",
-      "source": "SANS Internet Storm Center",
-      "source_url": "https://isc.sans.edu/rssfeed_full.xml",
-      "source_kind": "operations",
-      "published_at": "2026-12-03T22:54:45Z",
-      "age_hours": 65,
+      "id": "6a9727a79b9d",
+      "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+      "summary": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems.",
+      "source": "Microsoft Security Operations",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/topic/security-operations/feed/",
+      "source_kind": "research",
+      "published_at": "2026-12-01T17:00:00Z",
+      "age_hours": 146,
       "category": "threat-intel",
       "priority": "context",
-      "priority_score": 30,
+      "priority_score": 28,
       "tags": [
         "threat-intel"
       ],
@@ -1470,21 +1504,47 @@
       "is_kev": false
     },
     {
-      "id": "2fe91a352c37",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices.…",
+      "id": "25b12c711f53",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials.…",
       "source": "BleepingComputer",
       "source_url": "https://www.bleepingcomputer.com/feed/",
       "source_kind": "news",
-      "published_at": "2026-12-04T21:56:42Z",
-      "age_hours": 42,
+      "published_at": "2026-12-07T18:25:28Z",
+      "age_hours": 1,
+      "category": "identity",
+      "priority": "context",
+      "priority_score": 26,
+      "tags": [
+        "identity"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "Identity activity often becomes the first visible signal before mailbox, cloud or endpoint impact.",
+      "first_checks": [
+        "Review risky sign-ins, impossible travel and unfamiliar devices.",
+        "Check MFA, password and app-consent changes around the event.",
+        "Correlate the account with mailbox, endpoint and token activity."
+      ],
+      "escalate_when": "Escalate on successful anomalous sign-in, MFA reset, suspicious consent or token reuse.",
+      "is_kev": false
+    },
+    {
+      "id": "26976d8653f2",
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions.…",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/feed/",
+      "source_kind": "news",
+      "published_at": "2026-12-07T15:00:10Z",
+      "age_hours": 4,
       "category": "malware",
       "priority": "context",
-      "priority_score": 28,
+      "priority_score": 26,
       "tags": [
-        "malware",
-        "windows"
+        "malware"
       ],
       "evidence": [],
       "cves": [],
@@ -1498,18 +1558,153 @@
       "is_kev": false
     },
     {
-      "id": "6a9727a79b9d",
-      "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
-      "summary": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems.",
-      "source": "Microsoft Security Operations",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/topic/security-operations/feed/",
-      "source_kind": "research",
-      "published_at": "2026-12-01T17:00:00Z",
-      "age_hours": 119,
+      "id": "ba472f60314b",
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.…",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/feed/",
+      "source_kind": "news",
+      "published_at": "2026-12-07T14:51:42Z",
+      "age_hours": 4,
+      "category": "data-breach",
+      "priority": "context",
+      "priority_score": 26,
+      "tags": [
+        "data-breach"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "Breach reporting can reveal exposed credentials, third-party risk or activity relevant to current alerts.",
+      "first_checks": [
+        "Confirm whether your organization, supplier or technology stack is affected.",
+        "Monitor for related credential abuse, phishing and data access.",
+        "Capture confirmed scope and primary-source statements before escalating."
+      ],
+      "escalate_when": "Escalate on organizational exposure, credential compromise or matching suspicious activity.",
+      "is_kev": false
+    },
+    {
+      "id": "b8d919b7dd64",
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers.…",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/feed/",
+      "source_kind": "news",
+      "published_at": "2026-12-07T11:18:27Z",
+      "age_hours": 8,
+      "category": "data-breach",
+      "priority": "context",
+      "priority_score": 26,
+      "tags": [
+        "data-breach"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "Breach reporting can reveal exposed credentials, third-party risk or activity relevant to current alerts.",
+      "first_checks": [
+        "Confirm whether your organization, supplier or technology stack is affected.",
+        "Monitor for related credential abuse, phishing and data access.",
+        "Capture confirmed scope and primary-source statements before escalating."
+      ],
+      "escalate_when": "Escalate on organizational exposure, credential compromise or matching suspicious activity.",
+      "is_kev": false
+    },
+    {
+      "id": "674808351629",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment.…",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/feed/",
+      "source_kind": "news",
+      "published_at": "2026-12-06T21:27:55Z",
+      "age_hours": 22,
       "category": "threat-intel",
       "priority": "context",
-      "priority_score": 28,
+      "priority_score": 26,
+      "tags": [
+        "threat-intel"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "The report can provide context for alerts already in the queue and ideas for targeted hunting.",
+      "first_checks": [
+        "Extract only indicators and behaviors supported by the source.",
+        "Compare them with recent SIEM, EDR, identity and network alerts.",
+        "Record relevant findings without blocking on unverified indicators alone."
+      ],
+      "escalate_when": "Escalate when supported indicators match internal telemetry or the reported behavior appears in your environment.",
+      "is_kev": false
+    },
+    {
+      "id": "af75c21e0ebf",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.…",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/feed/",
+      "source_kind": "news",
+      "published_at": "2026-12-06T21:01:30Z",
+      "age_hours": 22,
+      "category": "data-breach",
+      "priority": "context",
+      "priority_score": 26,
+      "tags": [
+        "data-breach"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "Breach reporting can reveal exposed credentials, third-party risk or activity relevant to current alerts.",
+      "first_checks": [
+        "Confirm whether your organization, supplier or technology stack is affected.",
+        "Monitor for related credential abuse, phishing and data access.",
+        "Capture confirmed scope and primary-source statements before escalating."
+      ],
+      "escalate_when": "Escalate on organizational exposure, credential compromise or matching suspicious activity.",
+      "is_kev": false
+    },
+    {
+      "id": "0b5574bdcccb",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.…",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/feed/",
+      "source_kind": "news",
+      "published_at": "2026-12-06T18:36:49Z",
+      "age_hours": 24,
+      "category": "data-breach",
+      "priority": "context",
+      "priority_score": 22,
+      "tags": [
+        "data-breach"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "Breach reporting can reveal exposed credentials, third-party risk or activity relevant to current alerts.",
+      "first_checks": [
+        "Confirm whether your organization, supplier or technology stack is affected.",
+        "Monitor for related credential abuse, phishing and data access.",
+        "Capture confirmed scope and primary-source statements before escalating."
+      ],
+      "escalate_when": "Escalate on organizational exposure, credential compromise or matching suspicious activity.",
+      "is_kev": false
+    },
+    {
+      "id": "94f3bf2a7f05",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks.…",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/feed/",
+      "source_kind": "news",
+      "published_at": "2026-12-06T17:23:14Z",
+      "age_hours": 26,
+      "category": "threat-intel",
+      "priority": "context",
+      "priority_score": 22,
       "tags": [
         "threat-intel"
       ],
@@ -1533,88 +1728,7 @@
       "source_url": "https://www.bleepingcomputer.com/feed/",
       "source_kind": "news",
       "published_at": "2026-12-06T15:13:25Z",
-      "age_hours": 0,
-      "category": "data-breach",
-      "priority": "context",
-      "priority_score": 26,
-      "tags": [
-        "data-breach"
-      ],
-      "evidence": [],
-      "cves": [],
-      "why_l1_cares": "Breach reporting can reveal exposed credentials, third-party risk or activity relevant to current alerts.",
-      "first_checks": [
-        "Confirm whether your organization, supplier or technology stack is affected.",
-        "Monitor for related credential abuse, phishing and data access.",
-        "Capture confirmed scope and primary-source statements before escalating."
-      ],
-      "escalate_when": "Escalate on organizational exposure, credential compromise or matching suspicious activity.",
-      "is_kev": false
-    },
-    {
-      "id": "d82a403de19b",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.…",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/feed/",
-      "source_kind": "news",
-      "published_at": "2026-12-05T20:33:30Z",
-      "age_hours": 19,
-      "category": "vulnerability",
-      "priority": "context",
-      "priority_score": 26,
-      "tags": [
-        "vulnerability"
-      ],
-      "evidence": [],
-      "cves": [],
-      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
-      "first_checks": [
-        "Confirm whether the affected product and version exist in your environment.",
-        "Check patch or mitigation status with the asset owner.",
-        "Hunt for exploitation indicators named by the primary source."
-      ],
-      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
-      "is_kev": false
-    },
-    {
-      "id": "58f33c5158d0",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet.…",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/feed/",
-      "source_kind": "news",
-      "published_at": "2026-12-05T19:29:11Z",
-      "age_hours": 20,
-      "category": "threat-intel",
-      "priority": "context",
-      "priority_score": 26,
-      "tags": [
-        "threat-intel"
-      ],
-      "evidence": [],
-      "cves": [],
-      "why_l1_cares": "The report can provide context for alerts already in the queue and ideas for targeted hunting.",
-      "first_checks": [
-        "Extract only indicators and behaviors supported by the source.",
-        "Compare them with recent SIEM, EDR, identity and network alerts.",
-        "Record relevant findings without blocking on unverified indicators alone."
-      ],
-      "escalate_when": "Escalate when supported indicators match internal telemetry or the reported behavior appears in your environment.",
-      "is_kev": false
-    },
-    {
-      "id": "2f1e07f4ee29",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.…",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/feed/",
-      "source_kind": "news",
-      "published_at": "2026-12-05T15:05:15Z",
-      "age_hours": 24,
+      "age_hours": 28,
       "category": "data-breach",
       "priority": "context",
       "priority_score": 22,
@@ -1630,116 +1744,6 @@
         "Capture confirmed scope and primary-source statements before escalating."
       ],
       "escalate_when": "Escalate on organizational exposure, credential compromise or matching suspicious activity.",
-      "is_kev": false
-    },
-    {
-      "id": "59e0e37d0414",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "summary": "…",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/feed/",
-      "source_kind": "news",
-      "published_at": "2026-12-05T14:10:19Z",
-      "age_hours": 25,
-      "category": "threat-intel",
-      "priority": "context",
-      "priority_score": 22,
-      "tags": [
-        "threat-intel"
-      ],
-      "evidence": [],
-      "cves": [],
-      "why_l1_cares": "The report can provide context for alerts already in the queue and ideas for targeted hunting.",
-      "first_checks": [
-        "Extract only indicators and behaviors supported by the source.",
-        "Compare them with recent SIEM, EDR, identity and network alerts.",
-        "Record relevant findings without blocking on unverified indicators alone."
-      ],
-      "escalate_when": "Escalate when supported indicators match internal telemetry or the reported behavior appears in your environment.",
-      "is_kev": false
-    },
-    {
-      "id": "d683d40c566b",
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography.…",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/feed/",
-      "source_kind": "news",
-      "published_at": "2026-12-04T18:09:49Z",
-      "age_hours": 45,
-      "category": "endpoint",
-      "priority": "context",
-      "priority_score": 22,
-      "tags": [
-        "endpoint",
-        "browser"
-      ],
-      "evidence": [],
-      "cves": [],
-      "why_l1_cares": "Endpoint telemetry can confirm whether a public report is relevant to real activity in your estate.",
-      "first_checks": [
-        "Review process tree, signer, command line and parent-child relationships.",
-        "Correlate file, registry, persistence and outbound network events.",
-        "Search for the behavior across peer endpoints."
-      ],
-      "escalate_when": "Escalate on suspicious execution, persistence, defense evasion or confirmed user impact.",
-      "is_kev": false
-    },
-    {
-      "id": "b34a9440190f",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute.…",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/feed/",
-      "source_kind": "news",
-      "published_at": "2026-12-04T15:00:10Z",
-      "age_hours": 49,
-      "category": "threat-intel",
-      "priority": "context",
-      "priority_score": 22,
-      "tags": [
-        "threat-intel"
-      ],
-      "evidence": [],
-      "cves": [],
-      "why_l1_cares": "The report can provide context for alerts already in the queue and ideas for targeted hunting.",
-      "first_checks": [
-        "Extract only indicators and behaviors supported by the source.",
-        "Compare them with recent SIEM, EDR, identity and network alerts.",
-        "Record relevant findings without blocking on unverified indicators alone."
-      ],
-      "escalate_when": "Escalate when supported indicators match internal telemetry or the reported behavior appears in your environment.",
-      "is_kev": false
-    },
-    {
-      "id": "529eb14ae2c2",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware.…",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/feed/",
-      "source_kind": "news",
-      "published_at": "2026-12-04T14:15:23Z",
-      "age_hours": 49,
-      "category": "malware",
-      "priority": "context",
-      "priority_score": 22,
-      "tags": [
-        "malware",
-        "browser"
-      ],
-      "evidence": [],
-      "cves": [],
-      "why_l1_cares": "Named malware gives you a starting point for validating endpoint, network and identity telemetry.",
-      "first_checks": [
-        "Validate detections against process, file, persistence and network context.",
-        "Search for the same behavior or indicators across other hosts.",
-        "Identify the likely entry point and affected user account."
-      ],
-      "escalate_when": "Escalate on execution, persistence, credential access, command-and-control or spread to another host.",
       "is_kev": false
     }
   ]

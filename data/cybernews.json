@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T13:41:06.521345Z",
-  "generated_at_local": "2026-12-24T15:41+02:00",
+  "generated_at": "2026-12-25T13:32:56.723620Z",
+  "generated_at_local": "2026-12-25T15:32+02:00",
   "timezone": "Europe/Bucharest",
   "schedule": "Daily at 08:07 Europe/Bucharest",
   "stats": {
     "total": 54,
     "critical": 12,
-    "high": 4,
-    "watch": 22,
-    "context": 16,
+    "high": 3,
+    "watch": 20,
+    "context": 19,
     "categories": {
-      "vulnerability": 34,
+      "vulnerability": 32,
       "threat-intel": 8,
-      "data-breach": 4,
+      "data-breach": 6,
       "network": 2,
       "identity": 2,
       "endpoint": 2,
@@ -76,7 +76,7 @@
       "name": "SANS Internet Storm Center",
       "url": "https://isc.sans.edu/rssfeed_full.xml",
       "status": "ok",
-      "items": 5
+      "items": 6
     },
     {
       "name": "Splunk Security Advisories",
@@ -101,7 +101,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-23T00:00:00Z",
-      "age_hours": 38,
+      "age_hours": 62,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 100,
@@ -138,7 +138,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-23T00:00:00Z",
-      "age_hours": 38,
+      "age_hours": 62,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 100,
@@ -175,7 +175,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-23T00:00:00Z",
-      "age_hours": 38,
+      "age_hours": 62,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 100,
@@ -212,7 +212,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-23T00:00:00Z",
-      "age_hours": 38,
+      "age_hours": 62,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 100,
@@ -249,10 +249,10 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-22T00:00:00Z",
-      "age_hours": 62,
+      "age_hours": 86,
       "category": "vulnerability",
       "priority": "critical",
-      "priority_score": 100,
+      "priority_score": 96,
       "tags": [
         "vulnerability",
         "active-exploitation",
@@ -286,10 +286,10 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-22T00:00:00Z",
-      "age_hours": 62,
+      "age_hours": 86,
       "category": "vulnerability",
       "priority": "critical",
-      "priority_score": 100,
+      "priority_score": 96,
       "tags": [
         "vulnerability",
         "active-exploitation",
@@ -323,7 +323,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-18T00:00:00Z",
-      "age_hours": 158,
+      "age_hours": 182,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -360,7 +360,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-18T00:00:00Z",
-      "age_hours": 158,
+      "age_hours": 182,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -397,7 +397,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-18T00:00:00Z",
-      "age_hours": 158,
+      "age_hours": 182,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -434,7 +434,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-18T00:00:00Z",
-      "age_hours": 158,
+      "age_hours": 182,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -471,7 +471,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-18T00:00:00Z",
-      "age_hours": 158,
+      "age_hours": 182,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -508,7 +508,7 @@
       "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "source_kind": "kev",
       "published_at": "2026-12-18T00:00:00Z",
-      "age_hours": 158,
+      "age_hours": 182,
       "category": "vulnerability",
       "priority": "critical",
       "priority_score": 96,
@@ -545,7 +545,7 @@
       "source_url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
       "source_kind": "research",
       "published_at": "2026-12-11T21:40:18Z",
-      "age_hours": 304,
+      "age_hours": 328,
       "category": "vulnerability",
       "priority": "high",
       "priority_score": 72,
@@ -579,7 +579,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-23T12:00:00Z",
-      "age_hours": 26,
+      "age_hours": 50,
       "category": "vulnerability",
       "priority": "high",
       "priority_score": 68,
@@ -612,7 +612,7 @@
       "source_url": "https://cert.europa.eu/publications/security-advisories-rss",
       "source_kind": "advisory",
       "published_at": "2026-12-10T14:35:33Z",
-      "age_hours": 335,
+      "age_hours": 359,
       "category": "vulnerability",
       "priority": "high",
       "priority_score": 63,
@@ -632,37 +632,6 @@
       "is_kev": false
     },
     {
-      "id": "a05aa314a345",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding…",
-      "source": "CISA Advisories",
-      "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
-      "source_kind": "advisory",
-      "published_at": "2026-12-22T12:00:00Z",
-      "age_hours": 50,
-      "category": "vulnerability",
-      "priority": "high",
-      "priority_score": 56,
-      "tags": [
-        "vulnerability",
-        "reported-exploitation"
-      ],
-      "evidence": [],
-      "cves": [
-        "CVE-2026-138442",
-        "CVE-2026-145459"
-      ],
-      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
-      "first_checks": [
-        "Confirm whether the affected product and version exist in your environment.",
-        "Check patch or mitigation status with the asset owner.",
-        "Hunt for exploitation indicators named by the primary source."
-      ],
-      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
-      "is_kev": false
-    },
-    {
       "id": "91b1498e9375",
       "title": "Defending against a critical JSON.parse vulnerability in Node.js",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
@@ -671,7 +640,7 @@
       "source_url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
       "source_kind": "research",
       "published_at": "2026-12-23T02:43:08Z",
-      "age_hours": 35,
+      "age_hours": 59,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 52,
@@ -693,6 +662,37 @@
       "is_kev": false
     },
     {
+      "id": "a05aa314a345",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding…",
+      "source": "CISA Advisories",
+      "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "source_kind": "advisory",
+      "published_at": "2026-12-22T12:00:00Z",
+      "age_hours": 74,
+      "category": "vulnerability",
+      "priority": "watch",
+      "priority_score": 52,
+      "tags": [
+        "vulnerability",
+        "reported-exploitation"
+      ],
+      "evidence": [],
+      "cves": [
+        "CVE-2026-138442",
+        "CVE-2026-145459"
+      ],
+      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
+      "first_checks": [
+        "Confirm whether the affected product and version exist in your environment.",
+        "Check patch or mitigation status with the asset owner.",
+        "Hunt for exploitation indicators named by the primary source."
+      ],
+      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
+      "is_kev": false
+    },
+    {
       "id": "74d895ac5f35",
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
@@ -701,7 +701,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-18T12:00:00Z",
-      "age_hours": 146,
+      "age_hours": 170,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 52,
@@ -735,7 +735,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-17T12:00:00Z",
-      "age_hours": 170,
+      "age_hours": 194,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 52,
@@ -767,7 +767,7 @@
       "source_url": "https://cert.europa.eu/publications/security-advisories-rss",
       "source_kind": "advisory",
       "published_at": "2026-12-17T11:31:02Z",
-      "age_hours": 170,
+      "age_hours": 194,
       "category": "network",
       "priority": "watch",
       "priority_score": 51,
@@ -795,7 +795,7 @@
       "source_url": "https://cert.europa.eu/publications/security-advisories-rss",
       "source_kind": "advisory",
       "published_at": "2026-12-07T15:16:17Z",
-      "age_hours": 406,
+      "age_hours": 430,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 51,
@@ -819,87 +819,6 @@
       "is_kev": false
     },
     {
-      "id": "5db657a8c103",
-      "title": "2026-029: Critical Vulnerability in Keycloak",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
-      "summary": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected deployments as soon as possible.",
-      "source": "CERT-EU",
-      "source_url": "https://cert.europa.eu/publications/security-advisories-rss",
-      "source_kind": "advisory",
-      "published_at": "2026-12-21T16:48:57Z",
-      "age_hours": 69,
-      "category": "vulnerability",
-      "priority": "watch",
-      "priority_score": 49,
-      "tags": [
-        "vulnerability"
-      ],
-      "evidence": [],
-      "cves": [],
-      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
-      "first_checks": [
-        "Confirm whether the affected product and version exist in your environment.",
-        "Check patch or mitigation status with the asset owner.",
-        "Hunt for exploitation indicators named by the primary source."
-      ],
-      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
-      "is_kev": false
-    },
-    {
-      "id": "025cf71ee1e7",
-      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
-      "url": "https://isc.sans.edu/diary/rss/33648",
-      "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[ 1 ]. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins) more time to prepare, due to the Christmas break that started…",
-      "source": "SANS Internet Storm Center",
-      "source_url": "https://isc.sans.edu/rssfeed_full.xml",
-      "source_kind": "operations",
-      "published_at": "2026-12-22T06:48:16Z",
-      "age_hours": 55,
-      "category": "threat-intel",
-      "priority": "watch",
-      "priority_score": 48,
-      "tags": [
-        "threat-intel"
-      ],
-      "evidence": [],
-      "cves": [],
-      "why_l1_cares": "The report can provide context for alerts already in the queue and ideas for targeted hunting.",
-      "first_checks": [
-        "Extract only indicators and behaviors supported by the source.",
-        "Compare them with recent SIEM, EDR, identity and network alerts.",
-        "Record relevant findings without blocking on unverified indicators alone."
-      ],
-      "escalate_when": "Escalate when supported indicators match internal telemetry or the reported behavior appears in your environment.",
-      "is_kev": false
-    },
-    {
-      "id": "af18d1c017e4",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.…",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/feed/",
-      "source_kind": "news",
-      "published_at": "2026-12-24T13:02:50Z",
-      "age_hours": 1,
-      "category": "vulnerability",
-      "priority": "watch",
-      "priority_score": 47,
-      "tags": [
-        "vulnerability"
-      ],
-      "evidence": [],
-      "cves": [],
-      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
-      "first_checks": [
-        "Confirm whether the affected product and version exist in your environment.",
-        "Check patch or mitigation status with the asset owner.",
-        "Hunt for exploitation indicators named by the primary source."
-      ],
-      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
-      "is_kev": false
-    },
-    {
       "id": "684789a17336",
       "title": "Inductive Automation Ignition",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
@@ -908,7 +827,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-17T12:00:00Z",
-      "age_hours": 170,
+      "age_hours": 194,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 46,
@@ -937,7 +856,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-17T12:00:00Z",
-      "age_hours": 170,
+      "age_hours": 194,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 46,
@@ -958,6 +877,33 @@
       "is_kev": false
     },
     {
+      "id": "5db657a8c103",
+      "title": "2026-029: Critical Vulnerability in Keycloak",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+      "summary": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected deployments as soon as possible.",
+      "source": "CERT-EU",
+      "source_url": "https://cert.europa.eu/publications/security-advisories-rss",
+      "source_kind": "advisory",
+      "published_at": "2026-12-21T16:48:57Z",
+      "age_hours": 93,
+      "category": "vulnerability",
+      "priority": "watch",
+      "priority_score": 45,
+      "tags": [
+        "vulnerability"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
+      "first_checks": [
+        "Confirm whether the affected product and version exist in your environment.",
+        "Check patch or mitigation status with the asset owner.",
+        "Hunt for exploitation indicators named by the primary source."
+      ],
+      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
+      "is_kev": false
+    },
+    {
       "id": "ded8e2bcb331",
       "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
       "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
@@ -966,7 +912,7 @@
       "source_url": "https://cert.europa.eu/publications/security-advisories-rss",
       "source_kind": "advisory",
       "published_at": "2026-12-10T23:19:17Z",
-      "age_hours": 326,
+      "age_hours": 350,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 45,
@@ -993,7 +939,7 @@
       "source_url": "https://cert.europa.eu/publications/security-advisories-rss",
       "source_kind": "advisory",
       "published_at": "2026-12-10T22:05:24Z",
-      "age_hours": 328,
+      "age_hours": 351,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 45,
@@ -1025,7 +971,7 @@
       "source_url": "https://cert.europa.eu/publications/security-advisories-rss",
       "source_kind": "advisory",
       "published_at": "2026-12-10T14:36:06Z",
-      "age_hours": 335,
+      "age_hours": 359,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 45,
@@ -1053,7 +999,7 @@
       "source_url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
       "source_kind": "research",
       "published_at": "2026-12-23T03:35:12Z",
-      "age_hours": 34,
+      "age_hours": 58,
       "category": "identity",
       "priority": "watch",
       "priority_score": 44,
@@ -1075,6 +1021,60 @@
       "is_kev": false
     },
     {
+      "id": "025cf71ee1e7",
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[ 1 ]. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins) more time to prepare, due to the Christmas break that started…",
+      "source": "SANS Internet Storm Center",
+      "source_url": "https://isc.sans.edu/rssfeed_full.xml",
+      "source_kind": "operations",
+      "published_at": "2026-12-22T06:48:16Z",
+      "age_hours": 79,
+      "category": "threat-intel",
+      "priority": "watch",
+      "priority_score": 44,
+      "tags": [
+        "threat-intel"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "The report can provide context for alerts already in the queue and ideas for targeted hunting.",
+      "first_checks": [
+        "Extract only indicators and behaviors supported by the source.",
+        "Compare them with recent SIEM, EDR, identity and network alerts.",
+        "Record relevant findings without blocking on unverified indicators alone."
+      ],
+      "escalate_when": "Escalate when supported indicators match internal telemetry or the reported behavior appears in your environment.",
+      "is_kev": false
+    },
+    {
+      "id": "af18d1c017e4",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.…",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/feed/",
+      "source_kind": "news",
+      "published_at": "2026-12-24T13:02:50Z",
+      "age_hours": 25,
+      "category": "vulnerability",
+      "priority": "watch",
+      "priority_score": 43,
+      "tags": [
+        "vulnerability"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
+      "first_checks": [
+        "Confirm whether the affected product and version exist in your environment.",
+        "Check patch or mitigation status with the asset owner.",
+        "Hunt for exploitation indicators named by the primary source."
+      ],
+      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
+      "is_kev": false
+    },
+    {
       "id": "dbe3e58ab684",
       "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
@@ -1083,7 +1083,7 @@
       "source_url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
       "source_kind": "research",
       "published_at": "2026-12-14T18:45:07Z",
-      "age_hours": 235,
+      "age_hours": 259,
       "category": "supply-chain",
       "priority": "watch",
       "priority_score": 43,
@@ -1105,63 +1105,6 @@
       "is_kev": false
     },
     {
-      "id": "3380de9b3fc1",
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.…",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/feed/",
-      "source_kind": "news",
-      "published_at": "2026-12-23T09:34:17Z",
-      "age_hours": 28,
-      "category": "vulnerability",
-      "priority": "watch",
-      "priority_score": 42,
-      "tags": [
-        "vulnerability",
-        "patch"
-      ],
-      "evidence": [],
-      "cves": [],
-      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
-      "first_checks": [
-        "Confirm whether the affected product and version exist in your environment.",
-        "Check patch or mitigation status with the asset owner.",
-        "Hunt for exploitation indicators named by the primary source."
-      ],
-      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
-      "is_kev": false
-    },
-    {
-      "id": "149133e2d413",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.…",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/feed/",
-      "source_kind": "news",
-      "published_at": "2026-12-24T10:50:25Z",
-      "age_hours": 3,
-      "category": "endpoint",
-      "priority": "watch",
-      "priority_score": 40,
-      "tags": [
-        "endpoint",
-        "patch",
-        "windows"
-      ],
-      "evidence": [],
-      "cves": [],
-      "why_l1_cares": "Endpoint telemetry can confirm whether a public report is relevant to real activity in your estate.",
-      "first_checks": [
-        "Review process tree, signer, command line and parent-child relationships.",
-        "Correlate file, registry, persistence and outbound network events.",
-        "Search for the behavior across peer endpoints."
-      ],
-      "escalate_when": "Escalate on suspicious execution, persistence, defense evasion or confirmed user impact.",
-      "is_kev": false
-    },
-    {
       "id": "43d9ac88f644",
       "title": "Tenda Technology Co. HG15",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
@@ -1170,7 +1113,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-17T12:00:00Z",
-      "age_hours": 170,
+      "age_hours": 194,
       "category": "vulnerability",
       "priority": "watch",
       "priority_score": 40,
@@ -1193,57 +1136,32 @@
       "is_kev": false
     },
     {
-      "id": "1b7ae7f77963",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.…",
+      "id": "149133e2d413",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.…",
       "source": "BleepingComputer",
       "source_url": "https://www.bleepingcomputer.com/feed/",
       "source_kind": "news",
-      "published_at": "2026-12-24T09:49:51Z",
-      "age_hours": 4,
-      "category": "identity",
-      "priority": "watch",
-      "priority_score": 38,
-      "tags": [
-        "identity"
-      ],
-      "evidence": [],
-      "cves": [],
-      "why_l1_cares": "Identity activity often becomes the first visible signal before mailbox, cloud or endpoint impact.",
-      "first_checks": [
-        "Review risky sign-ins, impossible travel and unfamiliar devices.",
-        "Check MFA, password and app-consent changes around the event.",
-        "Correlate the account with mailbox, endpoint and token activity."
-      ],
-      "escalate_when": "Escalate on successful anomalous sign-in, MFA reset, suspicious consent or token reuse.",
-      "is_kev": false
-    },
-    {
-      "id": "2ad783523726",
-      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-      "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.",
-      "source": "Microsoft Threat Intelligence",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-      "source_kind": "research",
-      "published_at": "2026-12-23T22:22:29Z",
-      "age_hours": 15,
-      "category": "threat-intel",
+      "published_at": "2026-12-24T10:50:25Z",
+      "age_hours": 27,
+      "category": "endpoint",
       "priority": "watch",
       "priority_score": 36,
       "tags": [
-        "threat-intel"
+        "endpoint",
+        "patch",
+        "windows"
       ],
       "evidence": [],
       "cves": [],
-      "why_l1_cares": "The report can provide context for alerts already in the queue and ideas for targeted hunting.",
+      "why_l1_cares": "Endpoint telemetry can confirm whether a public report is relevant to real activity in your estate.",
       "first_checks": [
-        "Extract only indicators and behaviors supported by the source.",
-        "Compare them with recent SIEM, EDR, identity and network alerts.",
-        "Record relevant findings without blocking on unverified indicators alone."
+        "Review process tree, signer, command line and parent-child relationships.",
+        "Correlate file, registry, persistence and outbound network events.",
+        "Search for the behavior across peer endpoints."
       ],
-      "escalate_when": "Escalate when supported indicators match internal telemetry or the reported behavior appears in your environment.",
+      "escalate_when": "Escalate on suspicious execution, persistence, defense evasion or confirmed user impact.",
       "is_kev": false
     },
     {
@@ -1255,7 +1173,7 @@
       "source_url": "https://www.microsoft.com/en-us/security/blog/topic/cloud-security/feed/",
       "source_kind": "research",
       "published_at": "2026-12-12T03:20:24Z",
-      "age_hours": 298,
+      "age_hours": 322,
       "category": "threat-intel",
       "priority": "watch",
       "priority_score": 36,
@@ -1283,7 +1201,7 @@
       "source_url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
       "source_kind": "research",
       "published_at": "2026-12-11T17:00:00Z",
-      "age_hours": 309,
+      "age_hours": 333,
       "category": "threat-intel",
       "priority": "watch",
       "priority_score": 36,
@@ -1305,6 +1223,60 @@
       "is_kev": false
     },
     {
+      "id": "4405d05f7496",
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "url": "https://isc.sans.edu/diary/rss/33654",
+      "summary": "Wireshark has a new, nifty feature: distribution statistics.",
+      "source": "SANS Internet Storm Center",
+      "source_url": "https://isc.sans.edu/rssfeed_full.xml",
+      "source_kind": "operations",
+      "published_at": "2026-12-25T10:15:10Z",
+      "age_hours": 3,
+      "category": "threat-intel",
+      "priority": "context",
+      "priority_score": 34,
+      "tags": [
+        "threat-intel"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "The report can provide context for alerts already in the queue and ideas for targeted hunting.",
+      "first_checks": [
+        "Extract only indicators and behaviors supported by the source.",
+        "Compare them with recent SIEM, EDR, identity and network alerts.",
+        "Record relevant findings without blocking on unverified indicators alone."
+      ],
+      "escalate_when": "Escalate when supported indicators match internal telemetry or the reported behavior appears in your environment.",
+      "is_kev": false
+    },
+    {
+      "id": "1b7ae7f77963",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.…",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/feed/",
+      "source_kind": "news",
+      "published_at": "2026-12-24T09:49:51Z",
+      "age_hours": 28,
+      "category": "identity",
+      "priority": "context",
+      "priority_score": 34,
+      "tags": [
+        "identity"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "Identity activity often becomes the first visible signal before mailbox, cloud or endpoint impact.",
+      "first_checks": [
+        "Review risky sign-ins, impossible travel and unfamiliar devices.",
+        "Check MFA, password and app-consent changes around the event.",
+        "Correlate the account with mailbox, endpoint and token activity."
+      ],
+      "escalate_when": "Escalate on successful anomalous sign-in, MFA reset, suspicious consent or token reuse.",
+      "is_kev": false
+    },
+    {
       "id": "2996e85fd090",
       "title": "OFFIS DCMTK",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
@@ -1313,7 +1285,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-17T12:00:00Z",
-      "age_hours": 170,
+      "age_hours": 194,
       "category": "vulnerability",
       "priority": "context",
       "priority_score": 34,
@@ -1343,7 +1315,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-17T12:00:00Z",
-      "age_hours": 170,
+      "age_hours": 194,
       "category": "vulnerability",
       "priority": "context",
       "priority_score": 34,
@@ -1376,7 +1348,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-17T12:00:00Z",
-      "age_hours": 170,
+      "age_hours": 194,
       "category": "vulnerability",
       "priority": "context",
       "priority_score": 34,
@@ -1406,7 +1378,7 @@
       "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "source_kind": "advisory",
       "published_at": "2026-12-17T12:00:00Z",
-      "age_hours": 170,
+      "age_hours": 194,
       "category": "vulnerability",
       "priority": "context",
       "priority_score": 34,
@@ -1427,39 +1399,6 @@
       "is_kev": false
     },
     {
-      "id": "0ff84fed05ed",
-      "title": "DPS Telecom NetGuardian832-G5",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742…",
-      "source": "CISA Advisories",
-      "source_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
-      "source_kind": "advisory",
-      "published_at": "2026-12-17T12:00:00Z",
-      "age_hours": 170,
-      "category": "vulnerability",
-      "priority": "context",
-      "priority_score": 34,
-      "tags": [
-        "vulnerability"
-      ],
-      "evidence": [],
-      "cves": [
-        "CVE-2026-134590",
-        "CVE-2026-134906",
-        "CVE-2026-134911",
-        "CVE-2026-140328",
-        "CVE-2026-140438"
-      ],
-      "why_l1_cares": "A newly disclosed or exploited flaw can quickly turn into scanning, intrusion and noisy endpoint alerts.",
-      "first_checks": [
-        "Confirm whether the affected product and version exist in your environment.",
-        "Check patch or mitigation status with the asset owner.",
-        "Hunt for exploitation indicators named by the primary source."
-      ],
-      "escalate_when": "Escalate when an exposed affected asset, exploitation evidence or missing urgent mitigation is found.",
-      "is_kev": false
-    },
-    {
       "id": "ff54bb598a14",
       "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
@@ -1468,7 +1407,7 @@
       "source_url": "https://www.microsoft.com/en-us/security/blog/topic/cloud-security/feed/",
       "source_kind": "research",
       "published_at": "2026-12-15T19:15:00Z",
-      "age_hours": 210,
+      "age_hours": 234,
       "category": "cloud",
       "priority": "context",
       "priority_score": 34,
@@ -1495,7 +1434,7 @@
       "source_url": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
       "source_kind": "research",
       "published_at": "2026-12-10T10:00:00Z",
-      "age_hours": 340,
+      "age_hours": 364,
       "category": "endpoint",
       "priority": "context",
       "priority_score": 34,
@@ -1518,6 +1457,61 @@
       "is_kev": false
     },
     {
+      "id": "a71864a51890",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.…",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/feed/",
+      "source_kind": "news",
+      "published_at": "2026-12-24T14:00:43Z",
+      "age_hours": 24,
+      "category": "data-breach",
+      "priority": "context",
+      "priority_score": 32,
+      "tags": [
+        "data-breach",
+        "cloud"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "Breach reporting can reveal exposed credentials, third-party risk or activity relevant to current alerts.",
+      "first_checks": [
+        "Confirm whether your organization, supplier or technology stack is affected.",
+        "Monitor for related credential abuse, phishing and data access.",
+        "Capture confirmed scope and primary-source statements before escalating."
+      ],
+      "escalate_when": "Escalate on organizational exposure, credential compromise or matching suspicious activity.",
+      "is_kev": false
+    },
+    {
+      "id": "2ad783523726",
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.",
+      "source": "Microsoft Threat Intelligence",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
+      "source_kind": "research",
+      "published_at": "2026-12-23T22:22:29Z",
+      "age_hours": 39,
+      "category": "threat-intel",
+      "priority": "context",
+      "priority_score": 32,
+      "tags": [
+        "threat-intel"
+      ],
+      "evidence": [],
+      "cves": [],
+      "why_l1_cares": "The report can provide context for alerts already in the queue and ideas for targeted hunting.",
+      "first_checks": [
+        "Extract only indicators and behaviors supported by the source.",
+        "Compare them with recent SIEM, EDR, identity and network alerts.",
+        "Record relevant findings without blocking on unverified indicators alone."
+      ],
+      "escalate_when": "Escalate when supported indicators match internal telemetry or the reported behavior appears in your environment.",
+      "is_kev": false
+    },
+    {
       "id": "cdfe5234e680",
       "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
       "url": "https://isc.sans.edu/diary/rss/33650",
@@ -1526,7 +1520,7 @@
       "source_url": "https://isc.sans.edu/rssfeed_full.xml",
       "source_kind": "operations",
       "published_at": "2026-12-23T08:24:03Z",
-      "age_hours": 29,
+      "age_hours": 53,
       "category": "threat-intel",
       "priority": "context",
       "priority_score": 30,
@@ -1545,30 +1539,30 @@
       "is_kev": false
     },
     {
-      "id": "4dd3bd62ddb0",
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history.…",
+      "id": "58f4d3493225",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.…",
       "source": "BleepingComputer",
       "source_url": "https://www.bleepingcomputer.com/feed/",
       "source_kind": "news",
-      "published_at": "2026-12-23T08:30:49Z",
-      "age_hours": 29,
-      "category": "threat-intel",
+      "published_at": "2026-12-24T20:35:45Z",
+      "age_hours": 17,
+      "category": "data-breach",
       "priority": "context",
-      "priority_score": 28,
+      "priority_score": 26,
       "tags": [
-        "threat-intel"
+        "data-breach"
       ],
       "evidence": [],
       "cves": [],
-      "why_l1_cares": "The report can provide context for alerts already in the queue and ideas for targeted hunting.",
+      "why_l1_cares": "Breach reporting can reveal exposed credentials, third-party risk or activity relevant to current alerts.",
       "first_checks": [
-        "Extract only indicators and behaviors supported by the source.",
-        "Compare them with recent SIEM, EDR, identity and network alerts.",
-        "Record relevant findings without blocking on unverified indicators alone."
+        "Confirm whether your organization, supplier or technology stack is affected.",
+        "Monitor for related credential abuse, phishing and data access.",
+        "Capture confirmed scope and primary-source statements before escalating."
       ],
-      "escalate_when": "Escalate when supported indicators match internal telemetry or the reported behavior appears in your environment.",
+      "escalate_when": "Escalate on organizational exposure, credential compromise or matching suspicious activity.",
       "is_kev": false
     },
     {
@@ -1580,10 +1574,10 @@
       "source_url": "https://www.bleepingcomputer.com/feed/",
       "source_kind": "news",
       "published_at": "2026-12-23T20:56:29Z",
-      "age_hours": 17,
+      "age_hours": 41,
       "category": "data-breach",
       "priority": "context",
-      "priority_score": 26,
+      "priority_score": 22,
       "tags": [
         "data-breach"
       ],
@@ -1607,10 +1601,10 @@
       "source_url": "https://www.bleepingcomputer.com/feed/",
       "source_kind": "news",
       "published_at": "2026-12-23T20:19:22Z",
-      "age_hours": 17,
+      "age_hours": 41,
       "category": "threat-intel",
       "priority": "context",
-      "priority_score": 26,
+      "priority_score": 22,
       "tags": [
         "threat-intel"
       ],
@@ -1634,10 +1628,10 @@
       "source_url": "https://www.bleepingcomputer.com/feed/",
       "source_kind": "news",
       "published_at": "2026-12-23T18:33:14Z",
-      "age_hours": 19,
+      "age_hours": 43,
       "category": "data-breach",
       "priority": "context",
-      "priority_score": 26,
+      "priority_score": 22,
       "tags": [
         "data-breach"
       ],
@@ -1661,10 +1655,10 @@
       "source_url": "https://www.bleepingcomputer.com/feed/",
       "source_kind": "news",
       "published_at": "2026-12-23T17:40:49Z",
-      "age_hours": 20,
+      "age_hours": 44,
       "category": "threat-intel",
       "priority": "context",
-      "priority_score": 26,
+      "priority_score": 22,
       "tags": [
         "threat-intel"
       ],
@@ -1688,10 +1682,10 @@
       "source_url": "https://www.bleepingcomputer.com/feed/",
       "source_kind": "news",
       "published_at": "2026-12-23T15:00:10Z",
-      "age_hours": 23,
+      "age_hours": 47,
       "category": "network",
       "priority": "context",
-      "priority_score": 26,
+      "priority_score": 22,
       "tags": [
         "network",
         "network-appliance"
@@ -1716,10 +1710,10 @@
       "source_url": "https://www.bleepingcomputer.com/feed/",
       "source_kind": "news",
       "published_at": "2026-12-23T13:54:39Z",
-      "age_hours": 24,
+      "age_hours": 48,
       "category": "data-breach",
       "priority": "context",
-      "priority_score": 26,
+      "priority_score": 22,
       "tags": [
         "data-breach"
       ],
@@ -1743,7 +1737,7 @@
       "source_url": "https://www.bleepingcomputer.com/feed/",
       "source_kind": "news",
       "published_at": "2026-12-23T10:40:05Z",
-      "age_hours": 27,
+      "age_hours": 51,
       "category": "data-breach",
       "priority": "context",
       "priority_score": 22,
